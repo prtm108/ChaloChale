@@ -1,0 +1,60 @@
+.destination-card,
+.package-card {
+  border: 0;
+  border-radius: 0.75rem;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.destination-card:hover,
+.package-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(33, 37, 41, 0.12) !important;
+}
+
+.destination-card .card-img-top {
+  width: 100%;
+  height: 13rem;
+  object-fit: cover;
+}
+
+.destination-card .card-body,
+.package-card .card-body {
+  padding: 1.5rem;
+}
+
+.package-card .card-price {
+  font-size: 1.25rem;
+}
+
+.destination-card .btn,
+.package-card .btn {
+  min-width: 7rem;
+}
+
+@media (max-width: 575.98px) {
+  .destination-section,
+  .featured-section {
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+
+  .destination-card .card-img-top {
+    height: 12rem;
+  }
+
+  .destination-card .card-body,
+  .package-card .card-body {
+    padding: 1.25rem;
+  }
+
+  .package-card .btn {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .destination-card,
+  .package-card {
+    transition: none;
+  }
+}
